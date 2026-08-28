@@ -15,7 +15,7 @@ import os
 from gspread.utils import ValueRenderOption
 import streamlit as st
 import gspread
-import time0
+import time
 
 from gspread.utils import ValueRenderOption
 from io import BytesIO
