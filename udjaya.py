@@ -15,7 +15,8 @@ import os
 from gspread.utils import ValueRenderOption
 import streamlit as st
 import gspread
-import time
+import time0
+
 from gspread.utils import ValueRenderOption
 from io import BytesIO
 import sys
@@ -367,7 +368,7 @@ def genetic_algorithm(
     pop_size=3,
     generasi=10,
     pc=0.8,          # crossover rate
-    pm=0.2           # mutation rate
+    pm=0.1           # mutation rate
 ):
 
     jumlah_pelanggan = len(pelanggan)
